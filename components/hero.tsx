@@ -22,8 +22,9 @@ export function Hero() {
         </div>
 
         <h1 className="animate-float-up text-balance text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
-          The trading journal that
-          <span className="text-accent"> sharpens your edge</span>
+Track Every Trade.
+
+<span className="text-accent"> Improve Every Day</span>
         </h1>
 
         <p className="animate-float-up mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
